@@ -1,6 +1,6 @@
 # VCBase - Scene State Methods
 
-## `abstract` get_playback_state(vcserver)
+## get_playback_state(vcserver)
 
 Must Return the playback state of the scene as a tuple or list
 in the following order: `(current_frame, range_start, range_end)`
