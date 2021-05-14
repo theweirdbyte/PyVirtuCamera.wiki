@@ -19,9 +19,6 @@ Returns
 ```
 <br>
 
-***
-
-
 ##### platform : _str_
 ```
     Name of the DCC software where this code is running (e.g. 'Blender')
