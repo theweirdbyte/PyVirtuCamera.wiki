@@ -1,9 +1,9 @@
-* [get_playback_state( vcserver )](#get_playback_statevcserver)
-* [get_playback_fps( vcserver )](#get_playback_fpsvcserver)
-* [set_frame( vcserver, frame )](#set_framevcserver-frame)
-* [set_playback_range( vcserver, start, end )](#set_playback_rangevcserver-start-end)
-* [start_playback( vcserver, forward )](#start_playbackvcserver-forward)
-* [stop_playback( vcserver )](#stop_playbackvcserver)
+* [get_playback_state( vcserver )](#get_playback_state-vcserver-)
+* [get_playback_fps( vcserver )](#get_playback_fps-vcserver-)
+* [set_frame( vcserver, frame )](#set_frame-vcserver-frame-)
+* [set_playback_range( vcserver, start, end )](#set_playback_range-vcserver-start-end-)
+* [start_playback( vcserver, forward )](#start_playback-vcserver-forward-)
+* [stop_playback( vcserver )](#stop_playback-vcserver-)
 
 ***
 
@@ -80,8 +80,8 @@ end : float
 ```
 This method must start the playback of animation in the scene.
 Not used at the moment, but must be implemented just in case
-the app starts using it in the future. VCBase.set_frame()
-is called instead.
+the app starts using it in the future. At the moment
+VCBase.set_frame() is called instead.
 
 Parameters
 ----------
