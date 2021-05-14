@@ -1,13 +1,13 @@
-* [capture_will_start(vcserver)](#capture_will_startvcserver)
-* [capture_did_end(vcserver)](#capture_did_endvcserver)
-* [get_capture_coords(vcserver, camera_name)](#get_capture_coordsvcserver-camera_name)
-* [get_capture_buffer(vcserver, camera_name)](#get_capture_buffervcserver-camera_name)
-* [get_capture_pointer(vcserver, camera_name)](#get_capture_pointervcserver-camera_name)
-* [look_through_camera(vcserver, camera_name)](#look_through_cameravcserver-camera_name)
+* [capture_will_start( vcserver )](#capture_will_startvcserver)
+* [capture_did_end( vcserver )](#capture_did_endvcserver)
+* [get_capture_coords( vcserver, camera_name )](#get_capture_coordsvcserver-camera_name)
+* [get_capture_buffer( vcserver, camera_name )](#get_capture_buffervcserver-camera_name)
+* [get_capture_pointer( vcserver, camera_name )](#get_capture_pointervcserver-camera_name)
+* [look_through_camera( vcserver, camera_name )](#look_through_cameravcserver-camera_name)
 
 ***
 
-##### capture_will_start(vcserver)
+##### capture_will_start( vcserver )
 ```
 This method is called whenever a client app requests a video
 feed from the viewport. Usefull to init a pixel buffer
@@ -28,7 +28,7 @@ vcserver : virtucamera.VCServer object
 
 <br>
 
-##### capture_did_end(vcserver)
+##### capture_did_end( vcserver )
 ```
 Optional, this method is called whenever a client app
 stops the viewport video feed. Usefull to destroy a pixel buffer
@@ -42,7 +42,7 @@ vcserver : virtucamera.VCServer object
 
 <br>
 
-##### get_capture_coords(vcserver, camera_name)
+##### get_capture_coords( vcserver, camera_name )
 ```
 If vcserver.capture_mode == vcserver.CAPMODE_SCREENSHOT, it must
 return a tuple or list with the left-top coordinates (x,y)
@@ -74,7 +74,7 @@ tuple or list of 2 float
 
 <br>
 
-##### get_capture_buffer(vcserver, camera_name)
+##### get_capture_buffer( vcserver, camera_name )
 ```
 If vcserver.capture_mode == vcserver.CAPMODE_BUFFER, it must
 return a contiguous buffer as a Python bytes-like object
@@ -105,7 +105,7 @@ object - Buffer protocol
 
 <br>
 
-##### get_capture_pointer(vcserver, camera_name)
+##### get_capture_pointer( vcserver, camera_name )
 ```
 If vcserver.capture_mode == vcserver.CAPMODE_BUFFER_POINTER,
 it must return an int representing a memory address to the first
@@ -138,7 +138,7 @@ int
 
 <br>
 
-##### look_through_camera(vcserver, camera_name)
+##### look_through_camera( vcserver, camera_name )
 ```
 This method must set the viewport to look through
 the specified camera.
