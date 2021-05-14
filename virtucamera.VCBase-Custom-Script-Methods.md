@@ -1,5 +1,5 @@
-* [get_script_labels( vcserver )](#get_script_labelsvcserver)
-* [execute_script( vcserver, script_index, current_camera )](#execute_scriptvcserver-script_index-current_camera)
+* [get_script_labels( vcserver )](#get_script_labels-vcserver-)
+* [execute_script( vcserver, script_index, current_camera )](#execute_script-vcserver-script_index-current_camera-)
 
 ***
 
@@ -24,6 +24,7 @@ Returns
 tuple or list of str
     custom script labels.
 ```
+> Related: [VCBase.execute_script()](#execute_script-vcserver-script_index-current_camera-)
 
 <br>
 
@@ -55,3 +56,4 @@ script_index : int
 current_camera : str
     Name of the currently selected camera
 ```
+> Related: [VCBase.get_script_labels()](#get_script_labels-vcserver-)
