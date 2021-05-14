@@ -68,7 +68,7 @@ Returns
         as setting a value too high will lead to low framerates
         and high latency.
 ```
-> Related: ['main_thread_func' parameter](#main_thread_func--function-optional) ||| [virtucamera.VCBase](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase)
+> Related: [virtucamera.VCBase](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase) ||| ['main_thread_func' parameter](#main_thread_func--function-optional) ||| [VCServer.execute_pending_events()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#execute_pending_events)
 
 <br>
 
@@ -84,7 +84,7 @@ Returns
     An example of such a function would be Maya's
     maya.utils.executeInMainThreadWithResult()
 ```
-> Related: [virtucamera.VCBase](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase) ||| [maya.utils.executeInMainThreadWithResult()](https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/Python-Python-and-threading-htm.html)
+> Related: [virtucamera.VCBase](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase) ||| ['event_mode' parameter](#event_mode--int) ||| [maya.utils.executeInMainThreadWithResult()](https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/Python-Python-and-threading-htm.html)
 
 <br>
 
