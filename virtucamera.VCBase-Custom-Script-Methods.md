@@ -1,9 +1,9 @@
-* [get_script_labels(vcserver)](#get_script_labelsvcserver)
-* [execute_script(vcserver, script_index, current_camera)](#execute_scriptvcserver-script_index-current_camera)
+* [get_script_labels( vcserver )](#get_script_labelsvcserver)
+* [execute_script( vcserver, script_index, current_camera )](#execute_scriptvcserver-script_index-current_camera)
 
 ***
 
-##### get_script_labels(vcserver)
+##### get_script_labels( vcserver )
 ```
 Optionally Return a list or tuple of str with the labels of
 custom scripts to be called from VirtuCamera App. Each label is
@@ -27,7 +27,7 @@ tuple or list of str
 
 <br>
 
-##### execute_script(vcserver, script_index, current_camera)
+##### execute_script( vcserver, script_index, current_camera )
 ```
 Only required if VCBase.get_script_labels()
 has been implemented. This method is called whenever the user
