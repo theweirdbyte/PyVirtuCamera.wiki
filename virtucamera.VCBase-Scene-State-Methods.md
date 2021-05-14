@@ -1,13 +1,13 @@
-* [get_playback_state(vcserver)](#get_playback_statevcserver)
-* [get_playback_fps(vcserver)](#get_playback_fpsvcserver)
-* [set_frame(vcserver, frame)](#set_framevcserver-frame)
-* [set_playback_range(vcserver, start, end)](#set_playback_rangevcserver-start-end)
-* [start_playback(vcserver, forward)](#start_playbackvcserver-forward)
-* [stop_playback(vcserver)](#stop_playbackvcserver)
+* [get_playback_state( vcserver )](#get_playback_statevcserver)
+* [get_playback_fps( vcserver )](#get_playback_fpsvcserver)
+* [set_frame( vcserver, frame )](#set_framevcserver-frame)
+* [set_playback_range( vcserver, start, end )](#set_playback_rangevcserver-start-end)
+* [start_playback( vcserver, forward )](#start_playbackvcserver-forward)
+* [stop_playback( vcserver )](#stop_playbackvcserver)
 
 ***
 
-##### get_playback_state(vcserver)
+##### get_playback_state( vcserver )
 ```
 Must Return the playback state of the scene as a tuple or list
 in the following order: (current_frame, range_start, range_end)
@@ -28,7 +28,7 @@ tuple or list of 3 floats
 
 <br>
 
-##### get_playback_fps(vcserver)
+##### get_playback_fps( vcserver )
 ```
 Must return a float value with the scene playback rate
 in Frames Per Second.
@@ -46,7 +46,7 @@ float
 
 <br>
 
-##### set_frame(vcserver, frame)
+##### set_frame( vcserver, frame )
 ```
 Must set the current frame number on the scene
 
@@ -60,7 +60,7 @@ frame : float
 
 <br>
 
-##### set_playback_range(vcserver, start, end)
+##### set_playback_range( vcserver, start, end )
 ```
 Must set the animation frame range on the scene
 
@@ -76,7 +76,7 @@ end : float
 
 <br>
 
-##### start_playback(vcserver, forward)
+##### start_playback( vcserver, forward )
 ```
 This method must start the playback of animation in the scene.
 Not used at the moment, but must be implemented just in case
@@ -93,7 +93,7 @@ forward : bool
 
 <br>
 
-##### stop_playback(vcserver)
+##### stop_playback( vcserver )
 ```
 This method must stop the playback of animation in the scene.
 Not used at the moment, but must be implemented just in case
