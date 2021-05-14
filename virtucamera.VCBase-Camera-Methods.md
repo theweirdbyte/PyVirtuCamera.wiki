@@ -1,18 +1,18 @@
-### [get_scene_cameras(vcserver)](#get_scene_camerasvcserver-1)
-### [get_camera_exists(vcserver, camera_name)](#get_camera_existsvcserver-camera_name-1)
-### [get_camera_has_keys(vcserver, camera_name)](#get_camera_has_keysvcserver-camera_name-1)
-### [get_camera_focal_length(vcserver, camera_name)](#get_camera_focal_lengthvcserver-camera_name-1)
-### [get_camera_transform(vcserver, camera_name)](#get_camera_transformvcserver-camera_name-1)
-### [set_camera_flen(vcserver, camera_name, focal_length)](#set_camera_flenvcserver-camera_name-focal_length-1)
-### [set_camera_transform(vcserver, camera_name, transform_matrix)](#set_camera_transformvcserver-camera_name-transform_matrix-1)
-### [set_camera_flen_keys(vcserver, camera_name, keyframes, focal_length_values)](#set_camera_flen_keysvcserver-camera_name-keyframes-focal_length_values-1)
-### [set_camera_transform_keys(vcserver, camera_name, keyframes, transform_matrix_values)](#set_camera_transform_keysvcserver-camera_name-keyframes-transform_matrix_values-1)
-### [remove_camera_keys(vcserver, camera_name)](#remove_camera_keysvcserver-camera_name-1)
-### [create_new_camera(vcserver)](#create_new_cameravcserver-1)
+* [get_scene_cameras(vcserver)](#get_scene_camerasvcserver)
+* [get_camera_exists(vcserver, camera_name)](#get_camera_existsvcserver-camera_name)
+* [get_camera_has_keys(vcserver, camera_name)](#get_camera_has_keysvcserver-camera_name)
+* [get_camera_focal_length(vcserver, camera_name)](#get_camera_focal_lengthvcserver-camera_name)
+* [get_camera_transform(vcserver, camera_name)](#get_camera_transformvcserver-camera_name)
+* [set_camera_flen(vcserver, camera_name, focal_length)](#set_camera_flenvcserver-camera_name-focal_length)
+* [set_camera_transform(vcserver, camera_name, transform_matrix)](#set_camera_transformvcserver-camera_name-transform_matrix)
+* [set_camera_flen_keys(vcserver, camera_name, keyframes, focal_length_values)](#set_camera_flen_keysvcserver-camera_name-keyframes-focal_length_values)
+* [set_camera_transform_keys(vcserver, camera_name, keyframes, transform_matrix_values)](#set_camera_transform_keysvcserver-camera_name-keyframes-transform_matrix_values)
+* [remove_camera_keys(vcserver, camera_name)](#remove_camera_keysvcserver-camera_name)
+* [create_new_camera(vcserver)](#create_new_cameravcserver)
 
 ***
 
-### get_scene_cameras(vcserver)
+##### get_scene_cameras(vcserver)
 ```
 Must Return a list or tuple with the names of all the scene cameras.
 
@@ -27,9 +27,9 @@ tuple or list
     names of all the scene cameras.
 ```
 
-***
+<br>
 
-### get_camera_exists(vcserver, camera_name)
+##### get_camera_exists(vcserver, camera_name)
 ```
 Must Return True if the specified camera exists in the scene,
 False otherwise.
@@ -47,9 +47,9 @@ bool
     'True' if the camera 'camera_name' exists, 'False' otherwise.
 ```
 
-***
+<br>
 
-### get_camera_has_keys(vcserver, camera_name)
+##### get_camera_has_keys(vcserver, camera_name)
 ```
 Must Return whether the specified camera has animation keyframes
 in the transform or flocal length parameters, as a tuple or list,
@@ -71,9 +71,9 @@ tuple or list of 2 bool
     (transform_has_keys, focal_length_has_keys)
 ```
 
-***
+<br>
 
-### get_camera_focal_length(vcserver, camera_name)
+##### get_camera_focal_length(vcserver, camera_name)
 ```
 Must Return the focal length value of the specified camera.
 
@@ -90,9 +90,9 @@ float
     focal length value of the camera 'camera_name'.
 ```
 
-***
+<br>
 
-### get_camera_transform(vcserver, camera_name)
+##### get_camera_transform(vcserver, camera_name)
 ```
 Must return a tuple or list of 16 floats with the 4x4
 transform matrix of the specified camera.
@@ -122,9 +122,9 @@ tuple or list of 16 float
     (rxx, rxy, rxz, 0, ryx, ryy, ryz, 0, rzx, rzy, rzz, 0 , tx, ty, tz, 1)
 ```
 
-***
+<br>
 
-### set_camera_flen(vcserver, camera_name, focal_length)
+##### set_camera_flen(vcserver, camera_name, focal_length)
 ```
 Must set the focal length of the specified camera.
 
@@ -138,9 +138,9 @@ focal_length : float
     focal length value to be set on the camera 'camera_name'
 ```
 
-***
+<br>
 
-### set_camera_transform(vcserver, camera_name, transform_matrix)
+##### set_camera_transform(vcserver, camera_name, transform_matrix)
 ```
 Must set the transform of the specified camera.
 The transform matrix is provided as a tuple of 16 floats
@@ -167,9 +167,9 @@ transform_matrix : tuple of 16 floats
     transformation matrix to be set on the camera 'camera_name'
 ```
 
-***
+<br>
 
-### set_camera_flen_keys(vcserver, camera_name, keyframes, focal_length_values)
+##### set_camera_flen_keys(vcserver, camera_name, keyframes, focal_length_values)
 ```
 Must set keyframes on the focal length of the specified camera.
 The frame numbers are provided as a tuple of floats and
@@ -192,9 +192,9 @@ focal_length_values : tuple of floats
     focal length values to be set as keyframes on the camera 'camera_name'
 ```
 
-***
+<br>
 
-### set_camera_transform_keys(vcserver, camera_name, keyframes, transform_matrix_values)
+##### set_camera_transform_keys(vcserver, camera_name, keyframes, transform_matrix_values)
 ```
 Must set keyframes on the transform of the specified camera.
 The frame numbers are provided as a tuple of floats and
@@ -228,9 +228,9 @@ transform_matrix_values : tuple of tuples of 16 floats
     transformation matrixes to be set as keyframes on the camera 'camera_name'
 ```
 
-***
+<br>
 
-### remove_camera_keys(vcserver, camera_name)
+##### remove_camera_keys(vcserver, camera_name)
 ```
 This method must remove all transform
 and focal length keyframes in the specified camera.
@@ -243,9 +243,9 @@ camera_name : str
     Name of the camera to remove the keyframes from.
 ```
 
-***
+<br>
 
-### create_new_camera(vcserver)
+##### create_new_camera(vcserver)
 ```
 This method must create a new camera in the scene
 and return its name.
