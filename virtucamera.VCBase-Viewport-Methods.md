@@ -1,9 +1,9 @@
-* [capture_will_start( vcserver )](#capture_will_startvcserver)
-* [capture_did_end( vcserver )](#capture_did_endvcserver)
-* [get_capture_coords( vcserver, camera_name )](#get_capture_coordsvcserver-camera_name)
-* [get_capture_buffer( vcserver, camera_name )](#get_capture_buffervcserver-camera_name)
-* [get_capture_pointer( vcserver, camera_name )](#get_capture_pointervcserver-camera_name)
-* [look_through_camera( vcserver, camera_name )](#look_through_cameravcserver-camera_name)
+* [capture_will_start( vcserver )](#capture_will_start-vcserver-)
+* [capture_did_end( vcserver )](#capture_did_end-vcserver-)
+* [get_capture_coords( vcserver, camera_name )](#get_capture_coords-vcserver-camera_name-)
+* [get_capture_buffer( vcserver, camera_name )](#get_capture_buffer-vcserver-camera_name-)
+* [get_capture_pointer( vcserver, camera_name )](#get_capture_pointer-vcserver-camera_name-)
+* [look_through_camera( vcserver, camera_name )](#look_through_camera-vcserver-camera_name-)
 
 ***
 
@@ -25,6 +25,7 @@ Parameters
 vcserver : virtucamera.VCServer object
     Instance of virtucamera.VCServer calling this method.
 ```
+> Related: [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-) ||| [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.set_vertical_flip()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_vertical_flip-use_vflip-)
 
 <br>
 
@@ -71,6 +72,7 @@ Returns
 tuple or list of 2 float
     left-top screen coordinates of the capture region as (x,y).
 ```
+> Related: [VCServer.capture_mode](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes/_edit#capture_mode--int) ||| [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-)
 
 <br>
 
@@ -102,6 +104,7 @@ Returns
 object - Buffer protocol
     raw pixels of the viewport image as a contiguous Python buffer
 ```
+> Related: [VCServer.capture_mode](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes/_edit#capture_mode--int) ||| [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-)
 
 <br>
 
@@ -135,6 +138,7 @@ Returns
 int
     value of the memory address to the first element of the buffer.
 ```
+> Related: [VCServer.capture_mode](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes/_edit#capture_mode--int) ||| [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-)
 
 <br>
 
