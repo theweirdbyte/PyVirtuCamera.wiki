@@ -3,7 +3,7 @@
 * [get_camera_has_keys( vcserver, camera_name )](#get_camera_has_keys-vcserver-camera_name-)
 * [get_camera_focal_length( vcserver, camera_name )](#get_camera_focal_length-vcserver-camera_name-)
 * [get_camera_transform( vcserver, camera_name )](#get_camera_transform-vcserver-camera_name-)
-* [set_camera_flen( vcserver, camera_name, focal_length )](#set_camera_flen-vcserver-camera_name-focal_length-)
+* [set_camera_focal_length( vcserver, camera_name, focal_length )](#set_camera_focal_length-vcserver-camera_name-focal_length-)
 * [set_camera_transform( vcserver, camera_name, transform_matrix )](#set_camera_transform-vcserver-camera_name-transform_matrix-)
 * [set_camera_flen_keys( vcserver, camera_name, keyframes, focal_length_values )](#set_camera_flen_keys-vcserver-camera_name-keyframes-focal_length_values-)
 * [set_camera_transform_keys( vcserver, camera_name, keyframes, transform_matrix_values )](#set_camera_transform_keys-vcserver-camera_name-keyframes-transform_matrix_values-)
@@ -124,7 +124,7 @@ tuple or list of 16 float
 
 <br>
 
-##### set_camera_flen( vcserver, camera_name, focal_length )
+##### set_camera_focal_length( vcserver, camera_name, focal_length )
 ```
 Must set the focal length of the specified camera.
 
