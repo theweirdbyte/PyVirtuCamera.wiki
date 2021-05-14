@@ -1,3 +1,24 @@
+### virtucamera.VCServer Attributes (Read-Only)
+
+* [SERVER_VERSION](#server_version--tuple-of-3-int)
+* [is_event_loop_running](#is_event_loop_running--bool)
+* [current_camera](#current_camera--str)
+* [capture_mode](#capture_mode--int)
+* [capture_format](#capture_format--int)
+* [capture_width](#capture_width--int)
+* [capture_height](#capture_height--int)
+* [use_vflip](#use_vflip--bool)
+* [is_stopping](#is_stopping--bool)
+* [is_serving](#is_serving--bool)
+* [is_connected](#is_connected--bool)
+* [is_capturing](#is_capturing--bool)
+* [server_port](#server_port--int)
+* [client_ip](#client_ip--str)
+* [client_port](#client_port--int)
+
+***
+
+
 ##### SERVER_VERSION : _tuple of 3 int_
 ```
     version of PyVirtuCamera as (major,minor,patch)
