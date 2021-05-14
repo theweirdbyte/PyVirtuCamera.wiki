@@ -8,3 +8,7 @@ Provides methods to start and stop the server, generate a QR Code for easy app c
 
 * [Methods](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods)
 * [Attributes](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes)
+<br>
+
+### Creating virtucamera.VCServer object
+##### virtucamera.VCServer(platform, plugin_version, vcbase, event_mode, main_thread_func=None, python_executable=None)
