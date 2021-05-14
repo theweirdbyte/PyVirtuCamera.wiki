@@ -1,4 +1,4 @@
-### virtucamera.VCServer Attributes (Read-Only)
+All attributes are read-only
 
 * [SERVER_VERSION](#server_version--tuple-of-3-int)
 * [is_event_loop_running](#is_event_loop_running--bool)
