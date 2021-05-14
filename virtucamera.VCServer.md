@@ -11,7 +11,7 @@ Provides methods to start and stop the server, generate a QR Code for easy app c
 <br>
 
 ### Creating virtucamera.VCServer object
-##### virtucamera.VCServer([platform](#platform--str), [plugin_version](#plugin_version--tuple-of-3-int), [vcbase](#vcbase--virtucameravcbase-object), [event_mode](#event_mode--int), [main_thread_func](#main_thread_func--function-optional)=None, [python_executable](#python_executable--str-optional)=None)
+##### virtucamera.VCServer( [platform](#platform--str), [plugin_version](#plugin_version--tuple-of-3-int), [vcbase](#vcbase--virtucameravcbase-object), [event_mode](#event_mode--int), [main_thread_func](#main_thread_func--function-optional)=None, [python_executable](#python_executable--str-optional)=None )
 ```
 Returns
 -------
