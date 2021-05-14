@@ -1,18 +1,18 @@
-* [start_serving(port)](#start_servingport)
+* [start_serving( port )](#start_servingport)
 * [stop_serving()](#stop_serving)
 * [execute_pending_events()](#execute_pending_events)
 * [get_qr_string()](#get_qr_string)
-* [get_qr_image_qt(box_size)](#get_qr_image_qtbox_size)
-* [get_qr_image_raw(box_size)](#get_qr_image_rawbox_size)
-* [write_qr_image_png(file_path, box_size)](#write_qr_image_pngfile_path-box_size)
-* [set_capture_mode(capture_mode, capture_format=None)](#set_capture_modecapture_mode-capture_formatnone)
-* [set_capture_resolution(width, height)](#set_capture_resolutionwidth-height)
-* [set_vertical_flip(use_vflip)](#set_vertical_flipuse_vflip)
+* [get_qr_image_qt( box_size )](#get_qr_image_qtbox_size)
+* [get_qr_image_raw( box_size )](#get_qr_image_rawbox_size)
+* [write_qr_image_png( file_path, box_size )](#write_qr_image_pngfile_path-box_size)
+* [set_capture_mode( capture_mode, capture_format=None )](#set_capture_modecapture_mode-capture_formatnone)
+* [set_capture_resolution( width, height )](#set_capture_resolutionwidth-height)
+* [set_vertical_flip( use_vflip )](#set_vertical_flipuse_vflip)
 * [update_script_labels()](#update_script_labels)
 
 ***
 
-##### start_serving(port)
+##### start_serving( port )
 ```
 Starts the server, listening for incoming connections from
 VirtuCamera app in the provided TCP port. 
@@ -77,7 +77,7 @@ str
 
 <br>
 
-##### get_qr_image_qt(box_size)
+##### get_qr_image_qt( box_size )
 ```
 Returns QR Code image for client connection as a QPixmap Qt object.
 this image works with VirtuCamera app to connect to the server.
@@ -100,7 +100,7 @@ QPixmap object
 
 <br>
 
-##### get_qr_image_raw(box_size)
+##### get_qr_image_raw( box_size )
 ```
 Returns QR Code image as a Python byte array of greyscale
 pixels on each row. This image works with VirtuCamera app
@@ -120,7 +120,7 @@ array
 
 <br>
 
-##### write_qr_image_png(file_path, box_size)
+##### write_qr_image_png( file_path, box_size )
 ```
 Saves a QR image as a PNG file. This image works with
 VirtuCamera app to connect to the server. The server needs
@@ -137,7 +137,7 @@ box_size : int
 
 <br>
 
-##### set_capture_mode(capture_mode, capture_format=None)
+##### set_capture_mode( capture_mode, capture_format=None )
 ```
 This method must always be called from your implementation of
 VCBase.capture_will_start(), as it prepares the server for
@@ -202,7 +202,7 @@ capture_format : int, optional
 
 <br>
 
-##### set_capture_resolution(width, height)
+##### set_capture_resolution( width, height )
 ```
 This method must always be called from your implementation of
 VCBase.capture_will_start(), as it prepares the server for
@@ -225,7 +225,7 @@ height : int
 
 <br>
 
-##### set_vertical_flip(use_vflip)
+##### set_vertical_flip( use_vflip )
 ```
 Only if you are using VCServer.CAPMODE_BUFFER or
 VCServer.CAPMODE_BUFFER_POINTER as the capture_mode, this
