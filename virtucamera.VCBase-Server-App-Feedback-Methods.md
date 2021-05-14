@@ -1,11 +1,11 @@
-### [client_connected(vcserver, client_ip, client_port)](#client_connectedvcserver-client_ip-client_port-1)
-### [client_disconnected(vcserver)](#client_disconnectedvcserver-1)
-### [current_camera_changed(vcserver, current_camera)](#current_camera_changedvcserver-current_camera-1)
-### [server_did_stop(vcserver)](#server_did_stopvcserver-1)
+* [client_connected(vcserver, client_ip, client_port)](#client_connectedvcserver-client_ip-client_port)
+* [client_disconnected(vcserver)](#client_disconnectedvcserver)
+* [current_camera_changed(vcserver, current_camera)](#current_camera_changedvcserver-current_camera)
+* [server_did_stop(vcserver)](#server_did_stopvcserver)
 
 ***
 
-### client_connected(vcserver, client_ip, client_port)
+##### client_connected(vcserver, client_ip, client_port)
 ```
 Optional, this method is called whenever a client app
 connects to the server. Usefull to give the user
@@ -21,9 +21,9 @@ client_port : int
     port number of the remote client
 ```
 
-***
+<br>
 
-### client_disconnected(vcserver)
+##### client_disconnected(vcserver)
 ```
 Optional, this method is called whenever a client app
 disconnects from the server, even if it's disconnected by calling
@@ -36,9 +36,9 @@ vcserver : virtucamera.VCServer object
     Instance of virtucamera.VCServer calling this method.
 ```
 
-***
+<br>
 
-### current_camera_changed(vcserver, current_camera)
+##### current_camera_changed(vcserver, current_camera)
 ```
 Optional, this method is called when the user selects
 a different camera from the app. Usefull to give the user
@@ -52,9 +52,9 @@ current_camera : str
     Name of the new selected camera
 ```
 
-***
+<br>
 
-### server_did_stop(vcserver)
+##### server_did_stop(vcserver)
 ```
 Optional, calling stop_serving() on virtucamera.VCServer
 doesn't instantly stop the server, it is done in the background
