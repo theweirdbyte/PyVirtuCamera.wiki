@@ -2,3 +2,8 @@
 * [API Reference](https://github.com/shycats/PyVirtuCamera/wiki/API-Reference)
   * [virtucamera.VCServer](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer)
   * [virtucamera.VCBase](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase)
+    * [Scene State Methods](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Scene-State-Methods)
+    * [Camera Methods](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Camera-Methods)
+    * [Viewport Methods](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods)
+    * [Server/App Feedback Methods](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Server-Feedback-Methods)
+    * [Custom Script Methods](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Custom-Script-Methods)
