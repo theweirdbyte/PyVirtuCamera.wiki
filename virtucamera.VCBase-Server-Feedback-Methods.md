@@ -1,7 +1,7 @@
-* [client_connected( vcserver, client_ip, client_port )](#client_connectedvcserver-client_ip-client_port)
-* [client_disconnected( vcserver )](#client_disconnectedvcserver)
-* [current_camera_changed( vcserver, current_camera )](#current_camera_changedvcserver-current_camera)
-* [server_did_stop( vcserver )](#server_did_stopvcserver)
+* [client_connected( vcserver, client_ip, client_port )](#client_connected-vcserver-client_ip-client_port-)
+* [client_disconnected( vcserver )](#client_disconnected-vcserver-)
+* [current_camera_changed( vcserver, current_camera )](#current_camera_changed-vcserver-current_camera-)
+* [server_did_stop( vcserver )](#server_did_stop-vcserver-)
 
 ***
 
@@ -67,3 +67,4 @@ Parameters
 vcserver : virtucamera.VCServer object
     Instance of virtucamera.VCServer calling this method.
 ```
+> Related: [VCServer.stop_serving()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#stop_serving)
