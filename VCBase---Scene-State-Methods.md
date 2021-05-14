@@ -1,8 +1,8 @@
 ### [get_playback_state(vcserver)](#get_playback_statevcserver-1)
 ### [get_playback_fps(vcserver)](#get_playback_fpsvcserver-1)
-### [set_frame(vcserver, frame)](#set_framevcserverframe-1)
-### [set_playback_range(vcserver, start, end)](#set_playback_rangevcserverstartend-1)
-### [start_playback(vcserver, forward)](#start_playbackvcserverforward-1)
+### [set_frame(vcserver, frame)](#set_framevcserver-frame-1)
+### [set_playback_range(vcserver, start, end)](#set_playback_rangevcserver-start-end-1)
+### [start_playback(vcserver, forward)](#start_playbackvcserver-forward-1)
 ### [stop_playback(vcserver)](#stop_playbackvcserver-1)
 
 ***
