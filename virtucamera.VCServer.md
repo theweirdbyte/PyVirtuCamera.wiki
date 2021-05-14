@@ -43,6 +43,8 @@ Returns
     or getting the current frame. Methods of this class will be
     called asyncronously when needed.
 ```
+> Related: [virtucamera.VCBase](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase)
+
 <br>
 
 ##### event_mode : _int_
@@ -66,6 +68,8 @@ Returns
         as setting a value too high will lead to low framerates
         and high latency.
 ```
+> Related: ['main_thread_func' parameter](#main_thread_func--function-optional) ||| [virtucamera.VCBase](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase)
+
 <br>
 
 ##### main_thread_func : _function, optional_
@@ -80,6 +84,8 @@ Returns
     An example of such a function would be Maya's
     maya.utils.executeInMainThreadWithResult()
 ```
+> Related: [virtucamera.VCBase](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase) ||| [maya.utils.executeInMainThreadWithResult()](https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/Python-Python-and-threading-htm.html)
+
 <br>
 
 ##### python_executable : _str, optional_
