@@ -1,13 +1,13 @@
-* [start_serving( port )](#start_servingport)
+* [start_serving( port )](#start_serving-port-)
 * [stop_serving()](#stop_serving)
 * [execute_pending_events()](#execute_pending_events)
 * [get_qr_string()](#get_qr_string)
-* [get_qr_image_qt( box_size )](#get_qr_image_qtbox_size)
-* [get_qr_image_raw( box_size )](#get_qr_image_rawbox_size)
-* [write_qr_image_png( file_path, box_size )](#write_qr_image_pngfile_path-box_size)
-* [set_capture_mode( capture_mode, capture_format=None )](#set_capture_modecapture_mode-capture_formatnone)
-* [set_capture_resolution( width, height )](#set_capture_resolutionwidth-height)
-* [set_vertical_flip( use_vflip )](#set_vertical_flipuse_vflip)
+* [get_qr_image_qt( box_size )](#get_qr_image_qt-box_size-)
+* [get_qr_image_raw( box_size )](#get_qr_image_raw-box_size-)
+* [write_qr_image_png( file_path, box_size )](#write_qr_image_png-file_path-box_size-)
+* [set_capture_mode( capture_mode, capture_format=None )](#set_capture_mode-capture_mode-capture_formatnone-)
+* [set_capture_resolution( width, height )](#set_capture_resolution-width-height-)
+* [set_vertical_flip( use_vflip )](#set_vertical_flip-use_vflip-)
 * [update_script_labels()](#update_script_labels)
 
 ***
@@ -43,6 +43,7 @@ VCBase.server_did_stop() is called when the server
 is completely stopped. Calling VCServer.start_serving() before the
 server is stopped will return unsuccessfully.
 ```
+> Related: [VCBase.server_did_stop()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Server-Feedback-Methods#server_did_stop-vcserver-) ||| [VCServer.start_serving()](#start_serving-port-)
 
 <br>
 
@@ -61,6 +62,7 @@ You have to set the interval really low, less than 0.016
 seconds (60FPS) or even zero if it's allowed, as setting
 a value too high will lead to low framerates and high latency.
 ```
+> Related: [VCServer.is_event_loop_running](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes#is_event_loop_running--bool) ||| [VCServer.start_serving()](#start_serving-port-) ||| [VCBase.server_did_stop()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Server-Feedback-Methods#server_did_stop-vcserver-)
 
 <br>
 
@@ -68,12 +70,15 @@ a value too high will lead to low framerates and high latency.
 ```
 Returns a string that, when converted to a QR Code,
 works with VirtuCamera app to connect to the server.
+The server needs to be started with VCServer.start_serving()
+before calling this method.
 
 Returns
 -------
 str
     string to be converted to QR Code.
 ```
+> Related: [VCServer.start_serving()](#start_serving-port-)
 
 <br>
 
@@ -97,6 +102,7 @@ Returns
 QPixmap object
     QR Code image as a QPixmap Qt object.
 ```
+> Related: [VCServer.start_serving()](#start_serving-port-)
 
 <br>
 
@@ -117,6 +123,7 @@ Returns
 array
     QR Code image as a greyscale Python array.
 ```
+> Related: [VCServer.start_serving()](#start_serving-port-)
 
 <br>
 
@@ -134,6 +141,7 @@ file_path : str
 box_size : int
     Controls how many pixels each "box" of the QR code is
 ```
+> Related: [VCServer.start_serving()](#start_serving-port-)
 
 <br>
 
@@ -178,8 +186,8 @@ capturing the viewport with one of these three modes:
     provides a pointer, or for cases where you can extract
     the pointer with ctypes, although this can be a bit hacky.
 
-If you choose one of the buffer options, 'capture_format' must
-also be set depending on the channels and order of the buffer.
+If you choose one of the buffer options, parameter 'capture_format'
+must also be set depending on the channels and order of the buffer.
 At the moment float buffers are not supported, only 8-bit per
 channel is supported (0-255 unsigned int values).
 If you choose VCServer.CAPMODE_SCREENSHOT, you don't need to
@@ -199,6 +207,7 @@ capture_format : int, optional
     * VCServer.CAPFORMAT_UBYTE_RGBA
     * VCServer.CAPFORMAT_UBYTE_BGRA
 ```
+> Related: [VCBase.capture_will_start()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods#capture_will_start-vcserver-) ||| [VCBase.get_capture_coords()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods#get_capture_coords-vcserver-camera_name-) ||| [VCBase.get_capture_buffer()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods#get_capture_buffer-vcserver-camera_name-) ||| [VCBase.get_capture_pointer()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods#get_capture_pointer-vcserver-camera_name-)
 
 <br>
 
@@ -222,6 +231,7 @@ width : int
 height : int
     Vertical size of the captured image in pixels.
 ```
+> Related: [VCBase.capture_will_start()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods#capture_will_start-vcserver-) ||| [VCBase.get_capture_coords()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods#get_capture_coords-vcserver-camera_name-) ||| [VCBase.get_capture_buffer()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods#get_capture_buffer-vcserver-camera_name-) ||| [VCBase.get_capture_pointer()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods#get_capture_pointer-vcserver-camera_name-)
 
 <br>
 
@@ -239,6 +249,7 @@ use_vflip : bool
     Enables vertical flip of the viewport video feed
     if True, disabled otherwise.
 ```
+> Related: [VCBase.capture_will_start()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Viewport-Methods#capture_will_start-vcserver-)
 
 <br>
 
@@ -248,3 +259,4 @@ Sends custom script labels to VirtuCamera app.
 Call this method when you update custom scripts
 while the app is connected.
 ```
+> Related: [virtucamera.VCBase Custom Script Methods](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase-Custom-Script-Methods)
