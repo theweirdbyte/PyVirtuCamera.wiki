@@ -72,7 +72,7 @@ Returns
 tuple or list of 2 float
     left-top screen coordinates of the capture region as (x,y).
 ```
-> Related: [VCServer.capture_mode](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes#capture_mode--int) ||| [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-)
+> Related: [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.capture_mode](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes#capture_mode--int) ||| [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-)
 
 <br>
 
@@ -104,7 +104,7 @@ Returns
 object - Buffer protocol
     raw pixels of the viewport image as a contiguous Python buffer
 ```
-> Related: [VCServer.capture_mode](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes#capture_mode--int) ||| [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-)
+> Related: [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.capture_mode](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes#capture_mode--int) ||| [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-)
 
 <br>
 
@@ -138,7 +138,7 @@ Returns
 int
     value of the memory address to the first element of the buffer.
 ```
-> Related: [VCServer.capture_mode](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes#capture_mode--int) ||| [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-)
+> Related: [VCServer.set_capture_mode()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_mode-capture_mode-capture_formatnone-) ||| [VCServer.capture_mode](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Attributes#capture_mode--int) ||| [VCServer.set_capture_resolution()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#set_capture_resolution-width-height-)
 
 <br>
 
