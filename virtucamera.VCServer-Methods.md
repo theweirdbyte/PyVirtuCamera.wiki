@@ -12,7 +12,7 @@
 
 ***
 
-### start_serving(port)
+##### start_serving(port)
 ```
 Starts the server, listening for incoming connections from
 VirtuCamera app in the provided TCP port. 
@@ -31,9 +31,9 @@ bool
     True if server started successfully, False otherwise.
 ```
 
-***
+<br>
 
-### stop_serving()
+##### stop_serving()
 ```
 Stops the server. This method returns immediately but the server
 is shut-down in the background due to the asyncronous nature of some
@@ -44,9 +44,9 @@ is completely stopped. Calling VCServer.start_serving() before the
 server is stopped will return unsuccessfully.
 ```
 
-***
+<br>
 
-### execute_pending_events()
+##### execute_pending_events()
 ```
 If using event_mode VCServer.EVENTMODE_PULL, this method must
 be called regularly from the main thread while
@@ -62,9 +62,9 @@ seconds (60FPS) or even zero if it's allowed, as setting
 a value too high will lead to low framerates and high latency.
 ```
 
-***
+<br>
 
-### get_qr_string()
+##### get_qr_string()
 ```
 Returns a string that, when converted to a QR Code,
 works with VirtuCamera app to connect to the server.
@@ -75,9 +75,9 @@ str
     string to be converted to QR Code.
 ```
 
-***
+<br>
 
-### get_qr_image_qt(box_size)
+##### get_qr_image_qt(box_size)
 ```
 Returns QR Code image for client connection as a QPixmap Qt object.
 this image works with VirtuCamera app to connect to the server.
@@ -98,9 +98,9 @@ QPixmap object
     QR Code image as a QPixmap Qt object.
 ```
 
-***
+<br>
 
-### get_qr_image_raw(box_size)
+##### get_qr_image_raw(box_size)
 ```
 Returns QR Code image as a Python byte array of greyscale
 pixels on each row. This image works with VirtuCamera app
@@ -118,9 +118,9 @@ array
     QR Code image as a greyscale Python array.
 ```
 
-***
+<br>
 
-### write_qr_image_png(file_path, box_size)
+##### write_qr_image_png(file_path, box_size)
 ```
 Saves a QR image as a PNG file. This image works with
 VirtuCamera app to connect to the server. The server needs
@@ -135,9 +135,9 @@ box_size : int
     Controls how many pixels each "box" of the QR code is
 ```
 
-***
+<br>
 
-### set_capture_mode(capture_mode, capture_format=None)
+##### set_capture_mode(capture_mode, capture_format=None)
 ```
 This method must always be called from your implementation of
 VCBase.capture_will_start(), as it prepares the server for
@@ -200,9 +200,9 @@ capture_format : int, optional
     * VCServer.CAPFORMAT_UBYTE_BGRA
 ```
 
-***
+<br>
 
-### set_capture_resolution(width, height)
+##### set_capture_resolution(width, height)
 ```
 This method must always be called from your implementation of
 VCBase.capture_will_start(), as it prepares the server for
@@ -223,9 +223,9 @@ height : int
     Vertical size of the captured image in pixels.
 ```
 
-***
+<br>
 
-### set_vertical_flip(use_vflip)
+##### set_vertical_flip(use_vflip)
 ```
 Only if you are using VCServer.CAPMODE_BUFFER or
 VCServer.CAPMODE_BUFFER_POINTER as the capture_mode, this
@@ -240,9 +240,9 @@ use_vflip : bool
     if True, disabled otherwise.
 ```
 
-***
+<br>
 
-### update_script_labels()
+##### update_script_labels()
 ```
 Sends custom script labels to VirtuCamera app.
 Call this method when you update custom scripts
