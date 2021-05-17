@@ -87,11 +87,11 @@ Returns
 
 ##### python_executable : _str, optional_
 ```
-    Absolute path to the Python executable file of the DCC software.
-    This is needed to capture and encode the viewport image stream
-    in a parallel process. It will try to guess the path if it's not
-    provided, but this may not always work and it's better to
-    provide it explicitly. In Windows this is usually a python.exe
+    Only on Windows. Absolute path to the Python executable file of
+    the DCC software. This is needed to capture and encode the viewport
+    image stream in a parallel process. It will try to guess the path if
+    it's not provided, but this may not always work and it's better to
+    provide it explicitly. This is usually a python.exe
     file in the /bin or /python/bin folder under the DCC software
     installation path, but there are other variants
     like mayapy.exe in the case of Maya. A system Python installation
