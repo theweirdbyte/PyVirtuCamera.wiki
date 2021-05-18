@@ -3,3 +3,7 @@
 PyVirtuCamera is a Python module API to create VirtuCamera plug-ins.
 
 It has two main classes, [`virtucamera.VCServer`](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer) and [`virtucamera.VCBase`](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase). The first one provides the methods to handle communication with the app, the second one is an abstract base class that must be overloaded to implement most of its methods, where each method is dedicated to set or get some specific data related to the scene, the cameras, viewport capturing, server feedback, and custom script calling.
+
+You can check the source code of plug-ins already using PyVirtuCamera, as examples of how to use the API:
+* [VirtuCameraBlender](https://github.com/shycats/VirtuCameraBlender/blob/main/virtucamera_blender/virtucamera_blender.py)
+* [VirtuCameraMaya](https://github.com/shycats/VirtuCameraMaya/blob/master/plug-ins/virtuCameraMaya/virtuCameraMaya.py)
