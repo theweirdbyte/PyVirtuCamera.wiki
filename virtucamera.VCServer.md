@@ -61,9 +61,9 @@ Returns
         the main thread. This is usefull when the DCC software
         provides a way to register a timer that will call a function
         at regular intervals. You have to set the interval really low,
-        less than 0.016 seconds (60FPS) or even zero if it's allowed,
-        as setting a value too high will lead to low framerates
-        and high latency.
+        less than 0.016 seconds (60FPS) or even zero if it's allowed
+        without blocking, as setting a value too high will lead to
+        low framerates and high latency.
 ```
 > Related: [virtucamera.VCBase](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCBase) ||| ['main_thread_func' parameter](#main_thread_func--function-optional) ||| [VCServer.execute_pending_events()](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer-Methods#execute_pending_events)
 
