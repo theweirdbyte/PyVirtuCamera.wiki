@@ -2,7 +2,7 @@
 
 Abstract base class that must be overloaded to implement most of its methods, where each method is dedicated to set or get some specific data related to the scene, the cameras, viewport capturing, server feedback, and custom script calling.
 
-As a recommendation, you can copy the class definition from [vc_base.py](https://github.com/shycats/PyVirtuCamera/blob/main/virtucamera/vc_base.py) and paste it in your own file to start overloading it, each method is documented there. Then don't forget to change the class name and make it inherit from virtucamera.VCBase
+As a recommendation, you can copy the class definition from [vc_base.py](https://github.com/shycats/PyVirtuCamera/blob/main/virtucamera/vc_base.py) and paste it in your own file to start overloading it, each method is documented there. Then don't forget to make it inherit from virtucamera.VCBase
 
 Methods in this class will be called asyncronously from [`virtucamera.VCServer`](https://github.com/shycats/PyVirtuCamera/wiki/virtucamera.VCServer) as needed.
 
