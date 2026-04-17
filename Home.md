@@ -10,10 +10,6 @@ It has two main classes, [`virtucamera.VCServer`](https://github.com/shycats/PyV
 
 [API Reference](https://github.com/shycats/PyVirtuCamera/wiki/API-Reference)
 
-You can check the source code of plug-ins already using PyVirtuCamera, as examples of how to use the API:
-* [VirtuCameraBlender](https://github.com/shycats/VirtuCameraBlender/blob/main/virtucamera_blender/virtucamera_blender.py)
-* [VirtuCameraMaya](https://github.com/shycats/VirtuCameraMaya/blob/master/plug-ins/virtuCameraMaya/virtuCameraMaya.py)
-<br>
-<br>
+All the plug-ins are made using PyVirtuCamera.
 
 **Disclaimer** - We cannot be held responsible for any damages to your code or project-schedule as a result of your study and use of this documentation. We are not obliged to make any changes to the API at your request. When using this reference or inquiring for support, you do so at your own risk.
