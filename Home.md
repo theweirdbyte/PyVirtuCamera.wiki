@@ -2,7 +2,7 @@
 
 PyVirtuCamera is a Python module API to create VirtuCamera plug-ins.
 
-To use it, just download it from the [releases section](https://github.com/shycats/PyVirtuCamera/releases) and place it within your project, where you would normally place other Python dependencies. It contains a Python C-Extension module, so it's important to pick a release compatible with your Python version. (e.g.: cp37 for CPython 3.7)
+To use it, just download it from the [releases section](https://github.com/shycats/PyVirtuCamera/releases) and place it within your project, where you would normally place other Python dependencies. It contains a Python C-Extension module, so it's important to pick a release compatible with your Python version. (e.g.: cp311 for CPython 3.11)
 
 Then you can just `import virtucamera`.
 
